@@ -30,4 +30,4 @@ Exploratory data analysis of Coursera courses examining what drives enrollment �
 
 ### Let's connect
 
-[LinkedIn](www.linkedin.com/in/hakeem-leonard-44aa7610) · [Email](mailto:hakeem@bedesigned.co)
+[LinkedIn](https://www.linkedin.com/in/hakeem-leonard-44aa7610) · [Email](mailto:hakeem@bedesigned.co)
